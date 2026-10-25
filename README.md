@@ -6,7 +6,7 @@
 
 | | |
 |---|---|
-| **Live demo** | https://keerthanadevigovindaraj.github.io/HeatSink/ (free, no login) |
+| **Live demo** | https://khushilakhlani9.github.io/HeatSink/ | (free, no login) |
 | **Demo video (< 3 min)** | https://youtu.be/4AGqKQUWBaI|
 | **Track** | ClimaTech & Clean Energy |
 | **Built with** | Kiro IDE + Kiro CLI (specs, steering, hooks, MCP, property-based testing) |
