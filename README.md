@@ -143,8 +143,8 @@ tests/          property-based and unit tests
 
 ## Team
 
-1) Keerthana Devi Govindaraj 
-2) Khushi Lakhlani
+1) Khushi Lakhlani
+2) Keerthana Devi Govindaraj
 
 ## License
 
