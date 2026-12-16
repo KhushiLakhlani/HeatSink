@@ -6,7 +6,7 @@
 
 | | |
 |---|---|
-| **Live demo** | https://khushilakhlani9.github.io/HeatSink/ | (free, no login) |
+| **Live demo** | https://khushilakhlani.github.io/HeatSink/ | (free, no login) |
 | **Demo video (< 3 min)** | https://youtu.be/4AGqKQUWBaI|
 | **Track** | ClimaTech & Clean Energy |
 | **Built with** | Kiro IDE + Kiro CLI (specs, steering, hooks, MCP, property-based testing) |
@@ -68,7 +68,7 @@ But seawater cooling returns the heat to the ocean, typically several degrees wa
 Requirements: Node.js 20+ and npm.
 
 ```bash
-git clone https://github.com/KeerthanaDeviGovindaraj/HeatSink.git
+git clone https://github.com/KhushiLakhlani/HeatSink.git
 cd HeatSink
 npm install
 npm run dev      # open http://localhost:5173
